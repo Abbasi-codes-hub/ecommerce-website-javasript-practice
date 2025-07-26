@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Add to Cart</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css"
+    integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ=="
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <link rel="stylesheet" href="Addtocart.css">
+  <link rel="stylesheet" href="../../../main.css" />
+  <link rel="stylesheet" href="../../../../../footer.css">
+  <link rel="shortcut icon" href="../../../images/AddtoCart.png" type="image/png">
+</head>
+
+<body>
+  <header class="LoginSignup">
+    <div class="para-container">
+      <p class="para-top">Claim your Free Bonus and 70% Discount</p>
+    </div>
+    <ul class="navbaar-container">
+      <li>
+        <button class="login active">Login</button>
+      </li>
+      <li>
+        <button class="signup">Sign UP</button>
+      </li>
+    </ul>
+  </header>
+  <header class="container">
+    <div class="logo-brand">Codentix Store</div>
+    <nav class="navbaar-container">
+      <ul class="lists-cont">
+        <!-- Navigation Links -->
+        <li class="list"><a href="../../../../../index.html" class="link">Home</a></li>
+        <li class="list"><a href="#" class="link">About</a></li>
+        <li class="list"><a href="#" class="link">Products</a></li>
+        <li class="list nav-cart">
+          <a href="#" class="link nav-cart-icon">Contact</a>
+        </li>
+        <!-- Add to Cart Button (Pixel Perfect) -->
+        <li class="list">
+          <a href="#" class="link add-to-cart-button">
+            <!-- Cart Icon -->
+            <img src="/src/images/AddtoCart.png" alt="AddtoCart icon" id="addtocart" loading="lazy" width="40"
+              height="40" />
+            <!-- Cart Counter -->
+            <span class="counter" aria-label="Cart items">0</span>
+          </a>
+        </li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- addtocart products container starts -->
+  <section class="cartcontainer">
+    <div class="addtocartcontainer">
+      <div class="addtocartProducts-cont">
+        <!-- style card starts -->
+
+        <!-- products total prices section -->
+
+      </div>
+    </div>
+  </section>
+
+  <section class="productCartTotalElem">
+    <div class="productCartTotalElement">
+      <p>selected offer summary</p>
+      <div class="productOrderTotal">
+        <div>
+          <p>sub total</p>
+          <p class="productSubTotal">0</p>
+        </div>
+        <div>
+          <p>Tax</p>
+          <p class="productTax">$10</p>
+        </div>
+        <hr>
+        <div>
+          <p>final total</p>
+          <p class="productfinalToatal">0</p>
+        </div>
+      </div>
+      <button class="buyAllBtn">
+        <i class="fas fa-shopping-cart"></i> Buy All
+      </button>
+    </div>
+  </section>
+
+
+  <!-- template of CartProducts  -->
+
+  <template id="productTemplate">
+    <div class="cards" id="cardValue">
+      <article class="information [card]">
+        <span class="category">gfdgsfg</span>
+        <div class="imageContainer">
+          <img src="" alt="" class="productImage" width="50rem" />
+        </div>
+        <div class="productName_Rating">
+          <h2 class="productName"></h2>
+        </div>
+        <div class="productPriceElement">
+          <p class="productPrice"></p>
+          <p class="productActualPrice"></p>
+        </div>
+        <div class="stockElement">
+          <button type="button" class="cartIncrement">+</button>
+          <p class="productQuantity">1</p>
+          <button type="button" class="cartDecrement">-</button>
+        </div>
+        <button type="button" class="addto-cart-button" id="removeAdtocartBtn">
+          reomove
+        </button>
+      </article>
+    </div>
+  </template>
+
+  <!-- addtocart products container ends -->
+
+  <footer class="mega-footer">
+    <section class="footer-container">
+      <div class="left-footer">
+        <div class="brand-logo">Condentix Store</div>
+        <p class="para">
+          Lorem ipsum dolor sit amet consectetur adipisicing elit. Vero fuga
+          quo vel perspiciatis architecto similique vitae debitis autem,
+          nesciunt ducimus voluptate dignissimos eos aliquid minus inventore
+          velit nisi doloremque sed! Maxime quod voluptatum dolor delectus
+          rerum iusto repellendus error assumenda officia ipsa.
+        </p>
+        <div class="payments-methods">
+          <i class="fa-brands fa-cc-paypal" style="color: #74c0fc"></i>
+          <i class="fa-brands fa-cc-amazon-pay" style="color: #74c0fc"></i>
+          <i class="fa-brands fa-cc-apple-pay" style="color: #74c0fc"></i>
+        </div>
+      </div>
+      <div class="middle-footer">
+        <h1>Quick Links</h1>
+        <ul class="lists-cont">
+          <li class="list"><a href="#" class="link">Home</a></li>
+          <li class="list"><a href="#" class="link">About</a></li>
+          <li class="list"><a href="#" class="link">Smartphones</a></li>
+          <li class="list"><a href="#" class="link">Laptops</a></li>
+          <li class="list"><a href="#" class="link">Accessories</a></li>
+          <li class="list"><a href="#" class="link">Smart Watches</a></li>
+          <li class="list"><a href="#" class="link">Gaming Gear</a></li>
+        </ul>
+      </div>
+      <div class="middle-footer">
+        <h1>Quick Links</h1>
+        <ul class="lists-cont">
+          <li class="list"><a href="#" class="link">Contact us</a></li>
+          <li class="list"><a href="#" class="link">About Us</a></li>
+          <li class="list"><a href="#" class="link">Products</a></li>
+          <li class="list"><a href="#" class="link">Categories</a></li>
+          <li class="list"><a href="#" class="link">New Arrivals</a></li>
+          <li class="list"><a href="#" class="link">Best Sellers</a></li>
+          <li class="list"><a href="#" class="link">customer support</a></li>
+        </ul>
+      </div>
+      <div class="subscribe">
+        <h1>Subsribe for latest Updates</h1>
+        <form class="subsribe-form">
+          <div class="search-container">
+            <input type="email" placeholder="xyz@gmail.com" value="" autocapitalize="off" autocomplete="off" autofocus
+              required>
+          </div>
+          <button type="submit">subscribe</button>
+        </form>
+        <div class="links-social-media">
+          <i class="fa-brands fa-facebook" style="color: #74C0FC;"></i>
+          <i class="fa-brands fa-facebook-messenger" style="color: #74C0FC;"></i>
+          <i class="fa-brands fa-square-whatsapp" style="color: #74C0FC;"></i>
+          <i class="fa-brands fa-instagram" style="color: #74C0FC;"></i>
+          <i class="fa-brands fa-square-x-twitter" style="color: #74C0FC;"></i>
+          <i class="fa-brands fa-square-linkedin" style="color: #74C0FC;"></i>
+        </div>
+    </section>
+  </footer>
+
+  <!-- bottom footer section starts  -->
+  <footer class="bottom-footer">
+    <div class="footer-para">
+      &copy; 2025 Codentix Store. All rights reserved. Designed with precision
+      and Designed by samar Condentix.
+    </div>
+  </footer>
+  <script type="module" src="showAdtoCart.js"></script>
+</body>
+
+</html>

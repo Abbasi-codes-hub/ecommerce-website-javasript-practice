@@ -1,0 +1,238 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    font-size: 62.5%;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    font-family: 'Poppins', sans-serif;
+    /* background-color: #d1bb738b; */
+    margin: 0;
+}
+
+main {
+    flex: 1;
+}
+
+.cartcontainer {
+    /* height: 100vh ; */
+    width: 100%;
+    /* background-color: rgba(228, 189, 61, 0.079); */
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    padding: 2rem;
+}
+
+.addtocartcontainer {
+    width: 100%;
+}
+
+.addtocartProducts-cont {
+    width: 100%;
+    max-width: 80%;
+    margin: auto;
+    padding: 4rem 2rem;
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+}
+
+.information {
+    height: 14rem;
+    /* min-height: 14rem; */
+    display: flex;
+    justify-content: center;
+    justify-content: space-evenly;
+    align-items: center;
+    background-color: rgba(102, 101, 99, 0.218);
+    padding: 2rem;
+    gap: 4rem;
+    /* flex-wrap: wrap; */
+    border-radius: 1rem;
+}
+
+.category {
+    color: rgba(61, 59, 59, 0.642);
+    background-color: rgba(197, 196, 191, 0.793);
+    padding: 0.5rem 2rem;
+    border-radius: 4rem;
+    font-size: 1.4rem;
+    text-transform: capitalize;
+    font-weight: 700;
+    letter-spacing: 1.6px;
+    text-align: center;
+}
+
+.imageContainer {
+    width: 20rem;
+    height: 12rem;
+    overflow: hidden;
+}
+
+.productImage {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 1rem;
+    transition: transform 0.3s ease;
+}
+
+.productImage:hover {
+    transform: scale(1.1);
+}
+
+.productName_Rating {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 1rem;
+}
+
+.productName {
+    font-size: 2rem;
+    font-weight: 600;
+}
+
+.productRating {
+    font-size: 1.6rem;
+    display: flex;
+    align-items: center;
+    gap: 0.3rem;
+
+    /* text-align: center; */
+    i {
+        font-size: 1.4rem;
+    }
+}
+.productPrice{
+    font-size: 1.4rem;
+    font-weight: bold;
+    color: rgba(23, 78, 23, 0.642);
+}
+.stockElement {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    place-items: center;
+    border: 1px solid rgba(0, 0, 0, 0.2);
+    border-radius: 0.5rem;
+    overflow: hidden;
+    font-size: 1.6rem;
+}
+
+.cartDecrement,
+.cartIncrement {
+    background: none;
+    border: none;
+    padding: 1rem;
+    font-size: 1.5rem;
+    cursor: pointer;
+    transition: all 0.2s;
+}
+
+.productQuantity {
+    padding: 1rem;
+    font-size: 1.6rem;
+    text-align: center;
+}
+
+/* total cartproducts price box style starts */
+
+.productCartTotalElem {
+    display: flex;
+    justify-content: end;
+    align-items: center;
+    padding: 2rem;
+    /* background-color: #f5f5f5; */
+}
+
+.productCartTotalElement {
+    background: #ffffff;
+    padding: 2rem;
+    border-radius: 16px;
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.385);
+    max-width: 400px;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+.productCartTotalElement>p {
+    font-size: 1.5rem;
+    font-weight: 600;
+    color: #333;
+    text-transform: uppercase;
+    border-bottom: 1px solid #ddd;
+    padding-bottom: 0.5rem;
+    margin-bottom: 1rem;
+}
+
+.productOrderTotal>div {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 0.7rem 0;
+}
+
+.productOrderTotal>div p {
+    font-size: 1.5rem;
+    color: #444444cd;
+    text-transform: capitalize;
+    letter-spacing: 1px;
+}
+
+.productOrderTotal>div .productfinalToatal {
+    font-weight: 700;
+    font-size: 1.5rem;
+    color: #222222b3;
+    text-transform: capitalize;
+}
+
+.productOrderTotal hr {
+    border: none;
+    border-top: 1px solid #ccc;
+    margin: 1rem 0;
+}
+.buyAllBtn {
+  background: linear-gradient(to right, #1d976c, #93f9b9);
+  color: #fff;
+  border: none;
+  padding: 12px 20px;
+  font-size: 1rem;
+  font-weight: 600;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+}
+
+.buyAllBtn i {
+  font-size: 1.1rem;
+}
+
+.buyAllBtn:hover {
+  transform: scale(1.05);
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.1);
+}
+
+/* ✅ Footer Always at Bottom */
+.mega-footer {
+    background-color: #111827;
+    color: white;
+    text-align: center;
+    padding: 2rem 0;
+    font-size: 1.4rem;
+    margin-top: auto;
+}
